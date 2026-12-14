@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded private documents
+data/
+uploads/
+
+# Generated files
+*.db
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
